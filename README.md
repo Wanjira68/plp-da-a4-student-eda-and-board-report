@@ -66,3 +66,6 @@ The student and Duka datasets are simulated. The analysis identifies patterns an
 - `figures/`
 - `reports/`
 - `dashboard.md`
+## One-Page Board Report
+
+![Duka Electronics Board Report](duka_board_report.png)
